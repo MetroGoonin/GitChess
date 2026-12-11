@@ -1,2 +1,2 @@
 # GitChess
- uploaded chess
+This project is the c# implementation of a chess application inside of unity, with stylish sprites and tasteful musical notes. It provides the user with the option to play chess locally on a chic board, or engage in some original puzzles. It understands standard chess notation so any position can be transferred to it from other apps or irl games. All sprites and assets are copyright free. 
